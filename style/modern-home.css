@@ -1,0 +1,434 @@
+/* Modern Homepage Design - Inspired by Dribbble Reference */
+
+/* Color Palette Variables */
+:root {
+  --primary-color: #d4b6be;
+  --primary-dark: #b89aa2;
+  --primary-light: #f4e6ea;
+  --accent-color: #8b7a7f;
+  --text-dark: #2a2a2a;
+  --text-light: #6b6b6b;
+  --white: #ffffff;
+  --gray-50: #fafafa;
+  --gray-100: #f5f5f5;
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.12);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.16);
+}
+
+/* Hero Section - Section 1 */
+.u-section-1 {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(135deg, var(--primary-light) 0%, var(--white) 100%);
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  padding: 4rem 0;
+}
+
+.u-section-1::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(212, 182, 190, 0.3) 0%, rgba(255, 255, 255, 0.5) 100%);
+  z-index: 1;
+}
+
+.u-section-1 .u-sheet-1 {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.u-section-1 .u-group-1 {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(20px);
+  border-radius: 24px;
+  padding: 4rem 3.5rem;
+  max-width: 650px;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+.u-section-1 .u-text-1 {
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+  color: var(--text-dark);
+  letter-spacing: -0.02em;
+}
+
+.u-section-1 .u-text-2 {
+  font-size: clamp(1.1rem, 2vw, 1.35rem);
+  line-height: 1.7;
+  color: var(--text-light);
+  margin-bottom: 2.5rem;
+  font-weight: 400;
+}
+
+.u-section-1 .u-btn-2 {
+  background: var(--primary-color);
+  color: var(--white);
+  padding: 1.2rem 3rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  border-radius: 50px;
+  border: 2px solid var(--primary-color);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 16px rgba(212, 182, 190, 0.3);
+  display: inline-block;
+  text-decoration: none;
+}
+
+.u-section-1 .u-btn-2:hover {
+  background: var(--white);
+  color: var(--primary-color);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(212, 182, 190, 0.4);
+}
+
+/* Section 2 - Modern Wedding */
+.u-section-2 {
+  padding: 6rem 0;
+  background: var(--white);
+  position: relative;
+}
+
+.u-section-2 .u-shape-1 {
+  background: var(--primary-light);
+  /* border-radius: 80px; */
+}
+
+.u-section-2 .u-text-1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+}
+
+.u-section-2 .u-text-2 {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: var(--text-light);
+  margin-bottom: 2rem;
+}
+
+.u-section-2 .u-btn-2 {
+  background: #d4b6be !important;
+  color: #ffffff !important;
+  padding: 1rem 2.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  border: 2px solid #d4b6be !important;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  display: inline-block;
+  text-decoration: none;
+}
+
+.u-section-2 .u-btn-2:hover {
+  background: #b89aa2 !important;
+  color: #ffffff !important;
+  border-color: #b89aa2 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(212, 182, 190, 0.4);
+}
+
+.u-section-2 .u-image-2 {
+  border-radius: 20px;
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+}
+
+/* Section 3 - Talk to us */
+.u-section-3 {
+  padding: 6rem 0;
+  background: var(--gray-50);
+}
+
+.u-section-3 .u-shape-1 {
+  background: var(--primary-light);
+  /* border-radius: 80px; */
+}
+
+.u-section-3 .u-text-1 {
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  font-weight: 700;
+  color: var(--text-dark);
+  line-height: 1.3;
+  margin-bottom: 2rem;
+}
+
+.u-section-3 .u-line-1 {
+  background: var(--primary-color);
+  height: 4px;
+  width: 80px;
+  border-radius: 2px;
+}
+
+.u-section-3 .u-text-2 {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: var(--text-light);
+}
+
+.u-section-3 .u-btn-1 {
+  background: #d4b6be !important;
+  color: #ffffff !important;
+  padding: 1rem 2.5rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  border-radius: 50px;
+  border: 2px solid #d4b6be !important;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  transition: all 0.3s ease;
+  display: inline-block;
+  box-shadow: 0 4px 12px rgba(212, 182, 190, 0.3);
+  text-decoration: none;
+}
+
+.u-section-3 .u-btn-1:hover {
+  background: #b89aa2 !important;
+  color: #ffffff !important;
+  border-color: #b89aa2 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(212, 182, 190, 0.4);
+}
+
+/* Section 4 - Summer Wedding Colors */
+.u-section-4 {
+  padding: 6rem 0;
+  background: var(--white);
+}
+
+.u-section-4 .u-text-1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+}
+
+.u-section-4 .u-text-2 {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: var(--text-light);
+  margin-bottom: 2rem;
+}
+
+.u-section-4 .u-shape-1 {
+  background: var(--primary-light);
+  border-radius: 40px;
+}
+
+.u-section-4 .u-image-1,
+.u-section-4 .u-image-2 {
+  border-radius: 20px;
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+}
+
+.u-section-4 .u-btn-2 {
+  background: #d4b6be !important;
+  color: #ffffff !important;
+  padding: 1rem 2.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  border: 2px solid #d4b6be !important;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.u-section-4 .u-btn-2:hover {
+  background: #b89aa2 !important;
+  color: #ffffff !important;
+  border-color: #b89aa2 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(212, 182, 190, 0.4);
+}
+
+/* Section 6 - Wedding Ceremony */
+.u-section-6 {
+  padding: 6rem 0;
+  background: var(--primary-light);
+}
+
+.u-section-6 .u-group-1 {
+  background: var(--white);
+  border-radius: 24px;
+  padding: 3rem;
+  box-shadow: var(--shadow-lg);
+}
+
+.u-section-6 .u-text-1 {
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 1.5rem;
+}
+
+.u-section-6 .u-text-2 {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: var(--text-light);
+  margin-bottom: 2rem;
+}
+
+.u-section-6 .u-btn-2 {
+  background: #d4b6be !important;
+  color: #ffffff !important;
+  padding: 1.2rem 3rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  border: 2px solid #d4b6be !important;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.4s ease;
+  box-shadow: 0 4px 16px rgba(212, 182, 190, 0.3);
+  text-decoration: none;
+}
+
+.u-section-6 .u-btn-2:hover {
+  background: #b89aa2 !important;
+  color: #ffffff !important;
+  border-color: #b89aa2 !important;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(212, 182, 190, 0.5);
+}
+
+.u-section-6 .u-image-1,
+.u-section-6 .u-image-2,
+.u-section-6 .u-image-3 {
+  border-radius: 50%;
+  box-shadow: var(--shadow-md);
+  border: 8px solid var(--white);
+}
+
+/* Gallery Section */
+.u-section-7 .u-gallery-1 {
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.u-section-7 .u-gallery-item img {
+  transition: transform 0.4s ease;
+}
+
+.u-section-7 .u-gallery-item:hover img {
+  transform: scale(1.05);
+}
+
+/* Contact Section */
+.u-section-8 {
+  padding: 6rem 0;
+  background: var(--gray-50);
+}
+
+.u-section-8 .u-layout-cell-1 {
+  background: var(--primary-light);
+  border-radius: 20px;
+  padding: 3rem;
+}
+
+.u-section-8 .u-text-1 {
+  font-size: clamp(2rem, 4vw, 2.5rem);
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 1rem;
+}
+
+.u-section-8 .u-input {
+  border-radius: 12px;
+  padding: 1rem;
+  border: 2px solid #e0e0e0;
+  transition: all 0.3s ease;
+}
+
+.u-section-8 .u-input:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(212, 182, 190, 0.1);
+}
+
+.u-section-8 .u-btn-1 {
+  background: #d4b6be !important;
+  color: #ffffff !important;
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  font-weight: 700;
+  border-radius: 12px;
+  border: 2px solid #d4b6be !important;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  width: 100%;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.u-section-8 .u-btn-1:hover {
+  background: #b89aa2 !important;
+  border-color: #b89aa2 !important;
+  color: #ffffff !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(212, 182, 190, 0.4);
+}
+
+/* Responsive adjustments */
+@media (max-width: 991px) {
+  .u-section-1 .u-group-1 {
+    padding: 3rem 2.5rem;
+  }
+
+  .u-section-1 .u-text-1 {
+    font-size: clamp(2rem, 5vw, 3rem);
+  }
+}
+
+@media (max-width: 767px) {
+  .u-section-1 .u-group-1 {
+    padding: 2.5rem 2rem;
+  }
+
+  .u-section-1 .u-btn-2 {
+    padding: 1rem 2rem;
+    font-size: 0.95rem;
+  }
+
+  :root {
+    --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.06);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 6px 24px rgba(0, 0, 0, 0.12);
+  }
+}
+
+@media (max-width: 576px) {
+  .u-section-1 .u-group-1 {
+    padding: 2rem 1.5rem;
+  }
+
+  .u-section-1 .u-text-1 {
+    font-size: clamp(1.75rem, 5vw, 2.5rem);
+  }
+
+  .u-section-1 .u-text-2 {
+    font-size: 1rem;
+  }
+}

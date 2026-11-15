@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html style="font-size: 16px" lang="en">
 	<head>
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,12 +8,15 @@
 			content="Summer Wedding Colors, Wedding Ceremony" />
 		<meta name="description" content="" />
 		<title>Gallery</title>
-		<link
-			rel="stylesheet"
-			href="./style/main.css"
-			media="screen" />
+		<link rel="stylesheet" href="./style/main.css" media="screen" />
 		<link rel="stylesheet" href="./style/page.css" media="screen" />
 		<link rel="stylesheet" href="./style/gallery.css" media="screen" />
+		<link rel="stylesheet" href="./style/navbar.css" media="screen" />
+		<link rel="stylesheet" href="./style/animations.css" media="screen" />
+		<link
+			rel="stylesheet"
+			href="./style/contact-button.css"
+			media="screen" />
 		<script
 			class="u-script"
 			type="text/javascript"
@@ -24,6 +27,7 @@
 			type="text/javascript"
 			src="./js/main.js"
 			defer=""></script>
+		<script type="text/javascript" src="./js/navbar.js" defer=""></script>
 		<meta name="generator" content="BlackShadow 6.2.3, BlackShadow.com" />
 		<meta name="referrer" content="origin" />
 		<link
@@ -38,32 +42,6 @@
 		<meta name="theme-color" content="#d4b6be" />
 		<meta property="og:title" content="Gallery" />
 		<meta property="og:type" content="website" />
-		<script>
-			function gdprConfirmed() {
-				return true
-			}
-			function dynamicLoadScript(src) {
-				var script = document.createElement("script")
-				script.src =
-					src && typeof src === "string"
-						? src
-						: "https://www.google.com/recaptcha/api.js?render=6LetPRgiAAAAAGX121nVdkYGTN-RfCXh4wAlbDFh"
-				script.async = true
-				document.body.appendChild(script)
-				script.onload = function () {
-					let event = new CustomEvent("recaptchaLoaded")
-					document.dispatchEvent(event)
-				}
-			}
-			document.addEventListener("DOMContentLoaded", function () {
-				var confirmButton = document.querySelector(
-					".u-cookies-consent .u-button-confirm"
-				)
-				if (confirmButton) {
-					confirmButton.onclick = dynamicLoadScript
-				}
-			})
-		</script>
 		<script>
 			document.addEventListener("DOMContentLoaded", function () {
 				if (!gdprConfirmed()) {
@@ -86,13 +64,13 @@
 									.then(function (token) {
 										var forms =
 											document.getElementsByTagName(
-												"form"
+												"form",
 											)
 
 										for (var i = 0; i < forms.length; i++) {
 											var fields =
 												forms[i].getElementsByTagName(
-													"input"
+													"input",
 												)
 
 											for (
@@ -108,7 +86,7 @@
 												) {
 													field.setAttribute(
 														"value",
-														token
+														token,
 													)
 													break
 												}
@@ -139,7 +117,7 @@
 					grecaptcha,
 
 					"6LetPRgiAAAAAGX121nVdkYGTN-RfCXh4wAlbDFh",
-					{ contact: "contact" }
+					{ contact: "contact" },
 				)
 			})
 		</script>
@@ -148,23 +126,19 @@
 		data-path-to-root="/"
 		data-include-products="false"
 		class="u-body u-xl-mode"
-		data-lang="en">
+		data-lang="en"
+		data-page="gallery">
 		<header class="u-clearfix u-header u-header" id="sec-8409">
 			<div class="u-clearfix u-sheet u-valign-middle u-sheet-1">
-				<a href="#" class="u-image u-logo u-image-1">
+				<a href="/" class="u-image u-logo u-image-1">
 					<img
 						src="https://assets.nicepagecdn.com/d2cc3eaa/221557/images/default-logo.png"
-						class="u-logo-image u-logo-image-1" />
+						class="u-logo-image u-logo-image-1"
+						alt="BlackShadow Logo" />
 				</a>
-				<nav
-					class="u-menu u-menu-hamburger u-offcanvas u-menu-1"
-					data-responsive-from="XL">
-					<div
-						class="menu-collapse"
-						style="font-size: 1rem; letter-spacing: 0px">
-						<a
-							class="u-button-style u-custom-left-right-menu-spacing u-custom-padding-bottom u-custom-top-bottom-menu-spacing u-nav-link u-text-active-palette-1-base u-text-hover-palette-2-base"
-							href="#">
+				<nav class="u-menu u-menu-hamburger u-offcanvas u-menu-1">
+					<div class="menu-collapse">
+						<a class="u-button-style u-nav-link" href="#">
 							<svg class="u-svg-link" viewBox="0 0 24 24">
 								<use xlink:href="#menu-hamburger"></use>
 							</svg>
@@ -173,9 +147,6 @@
 								version="1.1"
 								id="menu-hamburger"
 								viewBox="0 0 16 16"
-								x="0px"
-								y="0px"
-								xmlns:xlink="http://www.w3.org/1999/xlink"
 								xmlns="http://www.w3.org/2000/svg">
 								<g>
 									<rect y="1" width="16" height="2"></rect>
@@ -185,31 +156,24 @@
 							</svg>
 						</a>
 					</div>
-					<div
-						class="u-custom-menu u-nav-container"
-						wfd-invisible="true">
+					<div class="u-custom-menu u-nav-container">
 						<ul class="u-nav u-unstyled u-nav-1">
 							<li class="u-nav-item">
-								<a
-									class="u-button-style u-nav-link u-text-active-palette-1-base u-text-hover-palette-2-base"
-									href="./index.html"
-									style="padding: 10px 20px"
+								<a class="u-button-style u-nav-link" href="/"
 									>Home</a
 								>
 							</li>
 							<li class="u-nav-item">
 								<a
-									class="u-button-style u-nav-link u-text-active-palette-1-base u-text-hover-palette-2-base"
+									class="u-button-style u-nav-link"
 									href="./about.html"
-									style="padding: 10px 20px"
 									>About Us</a
 								>
 							</li>
 							<li class="u-nav-item">
 								<a
-									class="u-button-style u-nav-link u-text-active-palette-1-base u-text-hover-palette-2-base"
-									href="/"
-									style="padding: 10px 20px"
+									class="u-button-style u-nav-link"
+									href="./gallery.html"
 									>Gallery</a
 								>
 							</li>
@@ -226,7 +190,7 @@
 									<li class="u-nav-item">
 										<a
 											class="u-button-style u-nav-link"
-											href="./index.html"
+											href="/"
 											>Home</a
 										>
 									</li>
@@ -240,7 +204,7 @@
 									<li class="u-nav-item">
 										<a
 											class="u-button-style u-nav-link"
-											href="/"
+											href="./gallery.html"
 											>Gallery</a
 										>
 									</li>
@@ -248,8 +212,7 @@
 							</div>
 						</div>
 						<div
-							class="u-black u-menu-overlay u-opacity u-opacity-70"
-							wfd-invisible="true"></div>
+							class="u-black u-menu-overlay u-opacity u-opacity-70"></div>
 					</div>
 				</nav>
 			</div>
@@ -264,8 +227,11 @@
 				data-animation-delay="500"></div>
 			<img
 				class="u-expanded-width u-image u-image-1"
-				src="https://assets.nicepagecdn.com/d2cc3eaa/221557/images/5675-min.jpg"
+				src="https://res.cloudinary.com/prasannarv/image/upload/v1794747993/BlackShadow/vertical/instabulkdownloader.com_C4jaViFSSlJ_04_byfkjj.jpg"
 				data-image-width="1980"
+				style="
+					object-position: bottom;
+				"
 				data-image-height="1321"
 				data-animation-name="customAnimationIn"
 				data-animation-duration="1500" />
@@ -284,16 +250,19 @@
 				<div
 					class="u-container-layout u-valign-middle u-container-layout-2">
 					<h1 class="u-align-left u-text u-text-1">
-						We love ambitious wedding plans
+						Every Picture Tells a Beautiful Love Story
 					</h1>
 					<p
 						class="u-align-left u-large-text u-text u-text-variant u-text-2">
-						Sample text. Lorem ipsum dolor sit amet, consectetur
-						adipiscing elit nullam nunc justo sagittis suscipit
-						ultrices.
+						Step into our world of beautiful wedding photography.
+						Explore the emotions, celebrations, and unforgettable
+						moments we've captured through our lens. From intimate
+						ceremonies to grand celebrations, every photograph
+						reflects a story filled with love, happiness, and
+						timeless memories.
 					</p>
 					<a
-						href="#"
+						href="./about.html"
 						class="u-active-palette-1-base u-align-left u-border-2 u-border-active-palette-1-base u-border-black u-border-hover-palette-1-base u-btn u-button-style u-hover-palette-1-base u-none u-text-active-black u-text-black u-text-hover-black u-btn-2"
 						>Read More</a
 					>
@@ -313,16 +282,19 @@
 				data-animation-name="customAnimationIn"
 				data-animation-duration="1500"
 				data-animation-delay="0">
-				Our events innovate, rather than follow trends
+				Beyond Photography, We Capture Emotions
 			</h2>
 			<p
 				class="u-align-center u-text u-text-2"
 				data-animation-name="customAnimationIn"
 				data-animation-duration="1500"
 				data-animation-delay="250">
-				Duis aute irure dolor in reprehenderit in voluptate velit esse
-				cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
-				cupidatat non proiden
+				Every wedding is filled with moments that deserve to be
+				remembered forever. At BlackShadow, we capture the beauty of
+				every celebration through creative compositions, natural
+				emotions, and artistic storytelling. Our gallery showcases the
+				special moments, genuine smiles, and unforgettable experiences
+				that make every love story unique.
 			</p>
 			<div class="custom-expanded u-list u-list-1">
 				<div class="u-repeater u-repeater-1">
@@ -335,12 +307,12 @@
 							class="u-container-layout u-similar-container u-container-layout-1">
 							<img
 								class="u-expanded-width u-image u-image-1"
-								src="https://assets.nicepagecdn.com/d2cc3eaa/221557/images/3453.jpg"
+								src="https://res.cloudinary.com/prasannarv/image/upload/v1794747991/BlackShadow/vertical/instabulkdownloader.com_C0RrXGVxorQ_04_gwvpdf.jpg"
 								data-image-width="800"
 								data-image-height="846" />
 							<h4
 								class="u-align-center u-text u-text-default u-text-3">
-								Destination Wedding
+								Destination Wedding Stories
 							</h4>
 						</div>
 					</div>
@@ -353,12 +325,12 @@
 							class="u-container-layout u-similar-container u-container-layout-2">
 							<img
 								class="u-expanded-width u-image u-image-2"
-								src="https://assets.nicepagecdn.com/d2cc3eaa/221557/images/young-bride-groom-having-beach-w.jpg"
+								src="https://res.cloudinary.com/prasannarv/image/upload/v1794747991/BlackShadow/vertical/instabulkdownloader.com_CqfHmZJOkTS_04_jimvwh.webp"
 								data-image-width="1380"
 								data-image-height="920" />
 							<h4
 								class="u-align-center u-text u-text-default u-text-4">
-								Complete, Worry-free Package
+								Beautiful Wedding Celebrations
 							</h4>
 						</div>
 					</div>
@@ -371,12 +343,12 @@
 							class="u-container-layout u-similar-container u-container-layout-3">
 							<img
 								class="u-expanded-width u-image u-image-3"
-								src="https://assets.nicepagecdn.com/d2cc3eaa/221557/images/people-having-some-drinks-beach.jpg"
+								src="https://res.cloudinary.com/prasannarv/image/upload/v1794747990/BlackShadow/vertical/instabulkdownloader.com_Cpiyi_uyXSv_04_d2frxe.webp"
 								data-image-width="1380"
 								data-image-height="920" />
 							<h4
 								class="u-align-center u-text u-text-default u-text-5">
-								Partial Packages
+								Pre-Wedding Moments
 							</h4>
 						</div>
 					</div>
@@ -389,12 +361,12 @@
 							class="u-container-layout u-similar-container u-container-layout-4">
 							<img
 								class="u-expanded-width u-image u-image-4"
-								src="https://assets.nicepagecdn.com/d2cc3eaa/221557/images/young-bride-groom-having-beach-w1.jpg"
+								src="https://res.cloudinary.com/prasannarv/image/upload/v1794747990/BlackShadow/vertical/instabulkdownloader.com_DJbfuHgxHtM_03_cm4zth.jpg"
 								data-image-width="1380"
 								data-image-height="920" />
 							<h4
 								class="u-align-center u-text u-text-default u-text-6">
-								Wedding​ Ceremonies
+								Traditional Wedding Ceremonies
 							</h4>
 						</div>
 					</div>
@@ -407,12 +379,12 @@
 							class="u-container-layout u-similar-container u-container-layout-5">
 							<img
 								class="u-expanded-width u-image u-image-5"
-								src="https://assets.nicepagecdn.com/d2cc3eaa/221557/images/tg-min.jpg"
+								src="https://res.cloudinary.com/prasannarv/image/upload/v1794747990/BlackShadow/vertical/instabulkdownloader.com_Cs-3GNsS9fM_04_sul7wk.jpg"
 								data-image-width="1200"
 								data-image-height="879" />
 							<h4
 								class="u-align-center u-text u-text-default u-text-7">
-								Sample Headline
+								Candid Love & Emotions
 							</h4>
 						</div>
 					</div>
@@ -425,12 +397,12 @@
 							class="u-container-layout u-similar-container u-container-layout-6">
 							<img
 								class="u-expanded-width u-image u-image-6"
-								src="https://assets.nicepagecdn.com/d2cc3eaa/221557/images/high-angle-girl-posing-with-flow.jpg"
+								src="https://res.cloudinary.com/prasannarv/image/upload/v1794747990/BlackShadow/vertical/instabulkdownloader.com_DJbfuHgxHtM_07_z6azp8.jpg"
 								data-image-width="1380"
 								data-image-height="920" />
 							<h4
 								class="u-align-center u-text u-text-default u-text-8">
-								Sample Headline
+								The Beauty of Togetherness
 							</h4>
 						</div>
 					</div>
@@ -443,12 +415,12 @@
 							class="u-container-layout u-similar-container u-container-layout-7">
 							<img
 								class="u-expanded-width u-image u-image-7"
-								src="https://assets.nicepagecdn.com/d2cc3eaa/221557/images/bride-groom-their-beach-wedding.jpg"
+								src="https://res.cloudinary.com/prasannarv/image/upload/v1794747990/BlackShadow/vertical/instabulkdownloader.com_CyvrBcZRQ00_01_ao3uox.jpg"
 								data-image-width="1380"
 								data-image-height="921" />
 							<h4
 								class="u-align-center u-text u-text-default u-text-9">
-								Sample Headline
+								Unforgettable Wedding Portraits
 							</h4>
 						</div>
 					</div>
@@ -461,12 +433,12 @@
 							class="u-container-layout u-similar-container u-container-layout-8">
 							<img
 								class="u-expanded-width u-image u-image-8"
-								src="https://assets.nicepagecdn.com/d2cc3eaa/221557/images/women-making-preparations-weddin2.jpg"
+								src="https://res.cloudinary.com/prasannarv/image/upload/v1794747989/BlackShadow/vertical/instabulkdownloader.com_Cpcmym6ynmV_05_nwm9yj.webp"
 								data-image-width="1380"
 								data-image-height="920" />
 							<h4
 								class="u-align-center u-text u-text-default u-text-10">
-								Sample Headline
+								Magical Celebration Moments
 							</h4>
 						</div>
 					</div>
@@ -479,12 +451,12 @@
 							class="u-container-layout u-similar-container u-container-layout-9">
 							<img
 								class="u-expanded-width u-image u-image-9"
-								src="https://assets.nicepagecdn.com/d2cc3eaa/221557/images/man-is-whirling-woman-they-look.jpg"
+								src="https://res.cloudinary.com/prasannarv/image/upload/v1794747989/BlackShadow/vertical/instabulkdownloader.com_CqqIGnEJRMC_03_nwkrkg.webp"
 								data-image-width="1380"
 								data-image-height="920" />
 							<h4
 								class="u-align-center u-text u-text-default u-text-11">
-								Sample Headline
+								A Day Full of Happiness
 							</h4>
 						</div>
 					</div>
@@ -510,7 +482,7 @@
 				data-image-height="920"
 				data-animation-name="customAnimationIn"
 				data-animation-duration="1500"
-				src="https://assets.nicepagecdn.com/d2cc3eaa/221557/images/beautiful-bride-groom-having-their-wedding-with-guests-beach_23-2149043992.jpg" />
+				src="https://res.cloudinary.com/prasannarv/image/upload/v1794747989/BlackShadow/vertical/instabulkdownloader.com_CrD1KDApJ-9_tq6rj3.webp" />
 			<div
 				class="u-container-align-left u-container-style u-group u-shape-rectangle u-white u-group-2"
 				data-animation-name="customAnimationIn"
@@ -519,15 +491,20 @@
 				<div
 					class="u-container-layout u-valign-middle u-container-layout-2">
 					<h2 class="u-align-left u-text u-text-1">
-						We create experiences that touch the heart
+						Moments That Stay Forever
 					</h2>
 					<p class="u-align-left u-text u-text-2">
-						Habitant morbi tristique senectus et. Nec dui nunc
-						mattis enim ut tellus. Semper auctor neque vitae tempus
-						quam pellentesque nec nam aliquam.&nbsp;<br />
+						Every photograph holds a beautiful memory, and every
+						frame tells a story worth remembering. At BlackShadow,
+						we combine creative photography, professional equipment,
+						and cinematic storytelling to capture your wedding in
+						the most beautiful way. From emotional expressions to
+						joyful celebrations, we preserve every precious detail
+						so you can experience the magic of your special day
+						again and again.
 					</p>
 					<a
-						href="#"
+						href="./about.html"
 						class="u-active-palette-1-base u-align-left u-border-2 u-border-active-palette-1-base u-border-black u-border-hover-palette-1-base u-btn u-button-style u-hover-palette-1-base u-none u-text-active-black u-text-black u-text-hover-black u-btn-2"
 						>Read More</a
 					>
@@ -553,144 +530,50 @@
 											class="u-container-layout u-valign-middle u-container-layout-1">
 											<h2
 												class="u-align-left u-text u-text-1">
-												Contact Us
+												Let's Capture Your Beautiful
+												Story
 											</h2>
 											<p
 												class="u-align-left u-text u-text-2">
-												Sample text. Click to select the
-												text box. Click again or double
-												click to start editing the text.
+												Your love story deserves to be
+												captured beautifully. Whether
+												you're planning an intimate
+												wedding or a grand celebration,
+												we'd love to hear about your
+												plans. Connect with BlackShadow
+												and let us turn your special
+												moments into memories that last
+												forever.
 											</p>
-											<div class="u-form u-form-1">
-												<form
-													action=""
-													class="u-clearfix u-form-spacing-30 u-form-vertical u-inner-form"
-													style="padding: 0"
-													source="email"
-													name="form">
-													<input
-														type="hidden"
-														id="siteId"
-														name="siteId"
-														value="221557"
-														wfd-invisible="true" />
-													<input
-														type="hidden"
-														id="pageId"
-														name="pageId"
-														value="2390003945"
-														wfd-invisible="true" />
-													<div
-														class="u-form-email u-form-group u-form-partition-factor-2 u-form-group-1">
-														<label
-															for="email-da30"
-															class="u-form-control-hidden u-label"
-															wfd-invisible="true"
-															>Email</label
-														>
-														<input
-															type="email"
-															placeholder="Enter a valid email address"
-															id="email-da30"
-															name="email"
-															class="u-border-2 u-border-grey-75 u-border-no-left u-border-no-right u-border-no-top u-input u-input-rectangle"
-															required="" />
-													</div>
-													<div
-														class="u-form-group u-form-name u-form-partition-factor-2 u-form-group-2">
-														<label
-															for="name-da30"
-															class="u-form-control-hidden u-label"
-															wfd-invisible="true"
-															>Name</label
-														>
-														<input
-															type="text"
-															placeholder="Enter your Name"
-															id="name-da30"
-															name="name"
-															class="u-border-2 u-border-grey-75 u-border-no-left u-border-no-right u-border-no-top u-input u-input-rectangle"
-															required="" />
-													</div>
-													<div
-														class="u-form-agree u-form-group u-form-group-3">
-														<label
-															class="u-block-0428-32 u-field-label"
-															style=""></label>
-														<input
-															type="checkbox"
-															id="agree-1d18"
-															name="agree"
-															class="u-agree-checkbox u-field-input"
-															required="" />
-														<label
-															for="agree-1d18"
-															class="u-block-0428-32 u-field-label"
-															style=""
-															>I accept the
-															<a href="#"
-																>Terms of
-																Service</a
-															>
-														</label>
-													</div>
-													<div
-														class="u-form-group u-form-message u-form-group-4">
-														<label
-															for="message-da30"
-															class="u-form-control-hidden u-label"
-															wfd-invisible="true"
-															>Message</label
-														>
-														<textarea
-															placeholder="Enter your message"
-															rows="4"
-															cols="50"
-															id="message-da30"
-															name="message"
-															class="u-border-2 u-border-grey-75 u-border-no-left u-border-no-right u-border-no-top u-input u-input-rectangle"
-															required=""></textarea>
-													</div>
-													<div
-														class="u-align-left u-form-group u-form-submit u-form-group-5">
-														<a
-															href="#"
-															class="u-border-2 u-border-black u-btn u-btn-submit u-button-style u-hover-black u-none u-text-black u-text-hover-white u-btn-1"
-															>Submit</a
-														>
-														<input
-															type="submit"
-															value="submit"
-															class="u-form-control-hidden"
-															wfd-invisible="true" />
-													</div>
-													<div
-														class="u-form-send-message u-form-send-success"
-														wfd-invisible="true">
-														Thank you! Your message
-														has been sent.
-													</div>
-													<div
-														class="u-form-send-error u-form-send-message"
-														wfd-invisible="true">
-														Unable to send your
-														message. Please fix
-														errors then try again.
-													</div>
-													<input
-														type="hidden"
-														value=""
-														name="recaptchaResponse"
-														wfd-invisible="true" />
-													<input
-														type="hidden"
-														name="formServices"
-														value="0fa3409e-da50-a7e3-2a96-ac3aef0a256d" />
-													<input
-														type="hidden"
-														name="siteKey"
-														value="6LetPRgiAAAAAGX121nVdkYGTN-RfCXh4wAlbDFh" />
-												</form>
+											<div
+												class="contact-button-container">
+												<a
+													href="mailto:contact@blackshadow.com?subject=Wedding%20Inquiry"
+													class="mailto-button">
+													<svg
+														xmlns="http://www.w3.org/2000/svg"
+														width="24"
+														height="24"
+														viewBox="0 0 24 24"
+														fill="none"
+														stroke="currentColor"
+														stroke-width="2"
+														stroke-linecap="round"
+														stroke-linejoin="round">
+														<path
+															d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+														<polyline
+															points="22,6 12,13 2,6"></polyline>
+													</svg>
+													<span
+														>Book Your Wedding
+														Photography</span
+													>
+												</a>
+												<p
+													class="contact-email-display">
+													contact@blackshadow.com
+												</p>
 											</div>
 										</div>
 									</div>
@@ -706,74 +589,52 @@
 												data-animation-duration="1500"
 												data-animation-delay="250">
 												<div
-													class="u-container-layout u-valign-top u-container-layout-2">
+													class="u-container-layout u-valign-top u-container-layout-2"
+													style="
+														border: 5px solid #eedfe3;
+														justify-content: center;
+														border-radius: 10px;
+													">
 													<p
 														class="u-align-left u-text u-text-3">
 														<b
-															>Ut enim ad minim
-															veniam, quis nostrud
-															exercitation ullamco
-															laboris nisi ut
-															aliquip ex ea
-															commodo consequat.
-															Duis aute irure
-															dolor in
-															reprehenderit in
-															voluptate velit esse
-															cillum dolore eu
-															fugiat nulla
-															pariatur. Excepteur
-															sint occaecat
-															cupidatat non
-															proident, sunt in
-															culpa qui officia
-															deserunt mollit anim
-															id est laborum.</b
+															>BlackShadow is a
+															professional wedding
+															photography and
+															cinematography
+															studio passionate
+															about capturing
+															genuine emotions and
+															beautiful
+															celebrations. We
+															specialize in candid
+															photography,
+															traditional wedding
+															portraits, and
+															cinematic
+															storytelling that
+															brings your love
+															story to life.</b
 														>
 														<br />
-														<br />Duis aute irure
-														dolor in reprehenderit
-														in voluptate velit esse
-														cillum dolore eu fugiat
-														nulla pariatur.
-														Excepteur sint occaecat
-														cupidatat non proident,
-														sunt in culpa qui
-														officia deserunt mollit
-														anim id est laborum.<br />
+														<br />Our photography
+														services include
+														complete wedding
+														coverage, pre-wedding
+														photoshoots, candid
+														photography, drone
+														coverage, cinematic
+														wedding films, and
+														premium photo albums. We
+														work closely with every
+														couple to understand
+														their vision and create
+														a personalized
+														experience that
+														preserves every special
+														moment.<br />
 													</p>
 												</div>
-											</div>
-										</div>
-									</div>
-									<div class="u-size-20">
-										<div class="u-layout-row">
-											<div
-												class="u-container-align-left u-container-style u-layout-cell u-size-36 u-layout-cell-3"
-												data-animation-name="customAnimationIn"
-												data-animation-duration="1500"
-												data-animation-delay="250">
-												<div
-													class="u-container-layout u-valign-top u-container-layout-3">
-													<p
-														class="u-align-left u-text u-text-4">
-														Sample text. Click to
-														select the text box.
-														Click again or double
-														click to start editing
-														the text.
-													</p>
-												</div>
-											</div>
-											<div
-												class="u-align-left u-container-style u-image u-layout-cell u-left-cell u-size-24 u-image-1"
-												data-image-width="626"
-												data-image-height="939"
-												data-animation-name="customAnimationIn"
-												data-animation-duration="1500"
-												data-animation-delay="500">
-												<div
-													class="u-container-layout u-container-layout-4"></div>
 											</div>
 										</div>
 									</div>
@@ -789,22 +650,113 @@
 			class="u-align-center u-clearfix u-footer u-grey-80 u-footer"
 			id="sec-b85e">
 			<div class="u-clearfix u-sheet u-sheet-1">
-				<p class="u-small-text u-text u-text-variant u-text-1">
-					Sample text. Click to select the text box. Click again or
-					double click to start editing the text.
-				</p>
+				<div
+					class="u-layout"
+					style="
+						display: flex;
+						justify-content: space-around;
+						flex-wrap: wrap;
+						text-align: left;
+						padding: 40px 0;
+					">
+					<div style="flex: 1; min-width: 200px; margin: 20px">
+						<h3 style="color: #d4b6be; margin-bottom: 15px">
+							BlackShadow Studio
+						</h3>
+						<p style="font-size: 14px; line-height: 1.8">
+							Capturing beautiful love stories through artistic
+							wedding photography and cinematic films. Every
+							moment preserved, every emotion remembered.
+						</p>
+					</div>
+					<div style="flex: 1; min-width: 200px; margin: 20px">
+						<h4 style="color: #d4b6be; margin-bottom: 15px">
+							Quick Links
+						</h4>
+						<ul
+							style="
+								list-style: none;
+								padding: 0;
+								font-size: 14px;
+								line-height: 2;
+							">
+							<li>
+								<a
+									href="/"
+									style="color: #fff; text-decoration: none"
+									>Home</a
+								>
+							</li>
+							<li>
+								<a
+									href="./about.html"
+									style="color: #fff; text-decoration: none"
+									>About Us</a
+								>
+							</li>
+							<li>
+								<a
+									href="./gallery.html"
+									style="color: #fff; text-decoration: none"
+									>Gallery</a
+								>
+							</li>
+							<li>
+								<a
+									href="#carousel_987d"
+									style="color: #fff; text-decoration: none"
+									>Contact</a
+								>
+							</li>
+						</ul>
+					</div>
+					<div style="flex: 1; min-width: 200px; margin: 20px">
+						<h4 style="color: #d4b6be; margin-bottom: 15px">
+							Our Services
+						</h4>
+						<ul
+							style="
+								list-style: none;
+								padding: 0;
+								font-size: 14px;
+								line-height: 2;
+							">
+							<li>Wedding Photography</li>
+							<li>Pre-Wedding Shoots</li>
+							<li>Candid Photography</li>
+							<li>Cinematic Videography</li>
+							<li>Drone Coverage</li>
+						</ul>
+					</div>
+					<div style="flex: 1; min-width: 200px; margin: 20px">
+						<h4 style="color: #d4b6be; margin-bottom: 15px">
+							Contact Us
+						</h4>
+						<p style="font-size: 14px; line-height: 2">
+							<strong>Email:</strong>
+							contact@blackshadow.com<br />
+							<strong>Phone:</strong> +91 888 409 0499
+						</p>
+					</div>
+				</div>
+				<div
+					style="
+						border-top: 1px solid #555;
+						padding-top: 20px;
+						margin-top: 20px;
+						display: flex;
+						justify-content: center;
+						align-items: center;
+						padding: 20px 0;
+					">
+					<p
+						class="u-small-text u-text u-text-variant u-text-1"
+						style="margin: 0">
+						© 2026 BlackShadow Studio. All Rights Reserved. | Every
+						Frame Tells a Story.
+					</p>
+				</div>
 			</div>
 		</footer>
-		<section class="u-backlink u-clearfix u-grey-80">
-			<a class="u-link" href="templates" target="_blank">
-				<span>Templates</span>
-			</a>
-			<p class="u-text">
-				<span>created with</span>
-			</p>
-			<a class="u-link" href="html-website-builder" target="_blank">
-				<span>HTML Website Builder</span> </a
-			>.
-		</section>
 	</body>
 </html>
