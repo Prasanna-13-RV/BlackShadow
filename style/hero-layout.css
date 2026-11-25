@@ -107,7 +107,7 @@
 }
 
 /* Tablet - Stack vertically */
-@media (max-width: 991px) {
+@media (max-width: 991.98px) {
   .u-section-1 .u-sheet-1 {
     grid-template-columns: 1fr;
     gap: 3rem;
@@ -125,7 +125,7 @@
 }
 
 /* Mobile */
-@media (max-width: 767px) {
+@media (max-width: 767.98px) {
   .u-section-1 .u-group-1 {
     padding: 2.5rem 2rem;
   }

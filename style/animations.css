@@ -82,3 +82,10 @@ html {
   opacity: 1;
   transform: translateY(0);
 }
+
+@media (prefers-reduced-motion: reduce) {
+  [data-animation-name] {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
+  }
+}

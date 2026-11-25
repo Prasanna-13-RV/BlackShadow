@@ -93,7 +93,7 @@
     padding: 10px 47px;
   }
   
-  @media (max-width: 1199px) {
+  @media (max-width: 1199.98px) {
     .u-section-1 .u-shape-1 {
       width: 849px;
     }
@@ -113,7 +113,7 @@
     }
   }
   
-  @media (max-width: 991px) {
+  @media (max-width: 991.98px) {
      .u-section-1 {
       min-height: 968px;
     }
@@ -143,7 +143,7 @@
     }
   }
   
-  @media (max-width: 767px) {
+  @media (max-width: 767.98px) {
      .u-section-1 {
       min-height: 1058px;
     }
@@ -181,7 +181,7 @@
     }
   }
   
-  @media (max-width: 575px) {
+  @media (max-width: 575.98px) {
      .u-section-1 {
       min-height: 919px;
     }
@@ -304,7 +304,7 @@
     padding: 10px 47px;
   }
   
-  @media (max-width: 1199px) {
+  @media (max-width: 1199.98px) {
     .u-section-2 .u-shape-1 {
       width: 849px;
     }
@@ -327,7 +327,7 @@
     }
   }
   
-  @media (max-width: 991px) {
+  @media (max-width: 991.98px) {
      .u-section-2 {
       min-height: 1020px;
     }
@@ -362,7 +362,7 @@
     }
   }
   
-  @media (max-width: 767px) {
+  @media (max-width: 767.98px) {
      .u-section-2 {
       min-height: 1067px;
     }
@@ -400,7 +400,7 @@
     }
   }
   
-  @media (max-width: 575px) {
+  @media (max-width: 575.98px) {
      .u-section-2 {
       min-height: 920px;
     }
@@ -605,7 +605,7 @@
     padding: 0;
   }
   
-  @media (max-width: 1199px) {
+  @media (max-width: 1199.98px) {
      .u-section-3 {
       min-height: 1164px;
     }
@@ -616,7 +616,7 @@
     }
   }
   
-  @media (max-width: 991px) {
+  @media (max-width: 991.98px) {
      .u-section-3 {
       min-height: 1676px;
     }
@@ -635,7 +635,7 @@
     }
   }
   
-  @media (max-width: 767px) {
+  @media (max-width: 767.98px) {
      .u-section-3 {
       min-height: 1734px;
     }
@@ -702,7 +702,7 @@
     }
   }
   
-  @media (max-width: 575px) {
+  @media (max-width: 575.98px) {
     .u-section-3 .u-text-1 {
       width: 340px;
     }
@@ -763,7 +763,7 @@
     padding: 15px 51px 15px 50px;
   }
   
-  @media (max-width: 991px) {
+  @media (max-width: 991.98px) {
     .u-section-4 .u-text-1 {
       width: 720px;
     }
@@ -773,7 +773,7 @@
     }
   }
   
-  @media (max-width: 767px) {
+  @media (max-width: 767.98px) {
     .u-section-4 .u-text-1 {
       width: 540px;
     }
@@ -783,7 +783,7 @@
     }
   }
   
-  @media (max-width: 575px) {
+  @media (max-width: 575.98px) {
     .u-section-4 .u-text-1 {
       width: 340px;
     }
@@ -892,7 +892,7 @@
     margin: -629px auto 0 10px;
   }
   
-  @media (max-width: 1199px) {
+  @media (max-width: 1199.98px) {
      .u-section-5 {
       min-height: 763px;
     }
@@ -936,7 +936,7 @@
     }
   }
   
-  @media (max-width: 991px) {
+  @media (max-width: 991.98px) {
      .u-section-5 {
       min-height: 1040px;
     }
@@ -974,7 +974,7 @@
     }
   }
   
-  @media (max-width: 767px) {
+  @media (max-width: 767.98px) {
      .u-section-5 {
       min-height: 871px;
     }
@@ -1011,7 +1011,7 @@
     }
   }
   
-  @media (max-width: 575px) {
+  @media (max-width: 575.98px) {
      .u-section-5 {
       min-height: 652px;
     }
@@ -1138,7 +1138,7 @@
     margin: -275px calc(((100% - 1140px) / 2)) 60px auto;
   }
   
-  @media (max-width: 1199px) {
+  @media (max-width: 1199.98px) {
     .u-section-6 .u-image-1 {
       width: 690px;
       min-height: 500px;
@@ -1176,7 +1176,7 @@
     }
   }
   
-  @media (max-width: 991px) {
+  @media (max-width: 991.98px) {
      .u-section-6 {
       min-height: 1356px;
     }
@@ -1211,7 +1211,7 @@
     }
   }
   
-  @media (max-width: 767px) {
+  @media (max-width: 767.98px) {
      .u-section-6 {
       min-height: 1265px;
     }
@@ -1250,7 +1250,7 @@
     }
   }
   
-  @media (max-width: 575px) {
+  @media (max-width: 575.98px) {
      .u-section-6 {
       min-height: 1108px;
     }
@@ -1395,7 +1395,7 @@
     padding-bottom: 20px;
   }
   
-  @media (max-width: 1199px) {
+  @media (max-width: 1199.98px) {
     .u-section-7 .u-sheet-1 {
       min-height: 776px;
     }
@@ -1430,7 +1430,7 @@
     }
   }
   
-  @media (max-width: 991px) {
+  @media (max-width: 991.98px) {
     .u-section-7 .u-sheet-1 {
       min-height: 2057px;
     }
@@ -1457,7 +1457,7 @@
     }
   }
   
-  @media (max-width: 767px) {
+  @media (max-width: 767.98px) {
     .u-section-7 .u-sheet-1 {
       min-height: 1574px;
     }
@@ -1494,7 +1494,7 @@
     }
   }
   
-  @media (max-width: 575px) {
+  @media (max-width: 575.98px) {
     .u-section-7 .u-sheet-1 {
       min-height: 1148px;
     }
@@ -1631,7 +1631,7 @@
     padding: 30px;
   }
   
-  @media (max-width: 1199px) {
+  @media (max-width: 1199.98px) {
     .u-section-8 .u-layout-wrap-1 {
       margin-left: initial;
     }
@@ -1661,7 +1661,7 @@
     }
   }
   
-  @media (max-width: 991px) {
+  @media (max-width: 991.98px) {
     .u-section-8 .u-layout-cell-1 {
       min-height: 100px;
     }
@@ -1679,7 +1679,7 @@
     }
   }
   
-  @media (max-width: 767px) {
+  @media (max-width: 767.98px) {
     .u-section-8 .u-container-layout-2 {
       padding-left: 10px;
       padding-right: 10px;
@@ -1700,7 +1700,7 @@
     }
   }
   
-  @media (max-width: 575px) {
+  @media (max-width: 575.98px) {
     .u-section-8 .u-container-layout-1 {
       padding-left: 20px;
       padding-right: 20px;

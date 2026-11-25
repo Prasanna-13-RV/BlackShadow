@@ -16552,25 +16552,25 @@
   
           /** publish-rules **/
           /*begin-media rules*/
-          @media (max-width: 767px) {
+          @media (max-width: 767.98px) {
           h1.u-title
           {
           font-size: 3.75rem;
           }
           }
-          @media (max-width: 575px) {
+          @media (max-width: 575.98px) {
           h1.u-title
           {
           font-size: 3rem;
           }
           }
-          @media (max-width: 575px) {
+          @media (max-width: 575.98px) {
           h2.u-subtitle
           {
           font-size: 1.5rem;
           }
           }
-          @media (max-width: 575px) {
+          @media (max-width: 575.98px) {
           h1:not(.u-title)
           {
           font-size: 2.25rem;
@@ -16580,7 +16580,7 @@
           list-icon-size: 0.8;
           }
           }
-          @media (max-width: 1199px) {
+          @media (max-width: 1199.98px) {
           h2:not(.u-subtitle)
           {
           font-size: 3rem;
@@ -16590,7 +16590,7 @@
           list-icon-size: 0.8;
           }
           }
-          @media (max-width: 575px) {
+          @media (max-width: 575.98px) {
           h2:not(.u-subtitle)
           {
           font-size: 2.25rem;
@@ -16600,7 +16600,7 @@
           list-icon-size: 0.8;
           }
           }
-          @media (max-width: 575px) {
+          @media (max-width: 575.98px) {
           h3
           {
           font-size: 1.5rem;
@@ -16778,7 +16778,7 @@
   .u-header .u-nav-2 {
     font-size: 1.25rem;
   }
-  @media (max-width: 1199px) {
+  @media (max-width: 1199.98px) {
     .u-header .u-menu-1 {
       width: auto;
     }
@@ -16798,22 +16798,22 @@
     width: 417px;
     margin: 49px auto;
   }
-  @media (max-width: 1199px) {
+  @media (max-width: 1199.98px) {
     .u-footer .u-sheet-1 {
       min-height: 99px;
     }
   }
-  @media (max-width: 991px) {
+  @media (max-width: 991.98px) {
     .u-footer .u-sheet-1 {
       min-height: 76px;
     }
   }
-  @media (max-width: 767px) {
+  @media (max-width: 767.98px) {
     .u-footer .u-sheet-1 {
       min-height: 57px;
     }
   }
-  @media (max-width: 575px) {
+  @media (max-width: 575.98px) {
     .u-footer .u-sheet-1 {
       min-height: 36px;
     }

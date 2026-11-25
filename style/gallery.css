@@ -93,7 +93,7 @@
     padding: 10px 47px;
   }
   
-  @media (max-width: 1199px) {
+  @media (max-width: 1199.98px) {
      .u-section-1 {
       min-height: 1021px;
     }
@@ -119,7 +119,7 @@
     }
   }
   
-  @media (max-width: 991px) {
+  @media (max-width: 991.98px) {
      .u-section-1 {
       min-height: 1063px;
     }
@@ -148,7 +148,7 @@
     }
   }
   
-  @media (max-width: 767px) {
+  @media (max-width: 767.98px) {
      .u-section-1 {
       min-height: 1218px;
     }
@@ -183,7 +183,7 @@
     }
   }
   
-  @media (max-width: 575px) {
+  @media (max-width: 575.98px) {
      .u-section-1 {
       min-height: 1061px;
     }
@@ -489,7 +489,7 @@
     padding: 0;
   }
   
-  @media (max-width: 1199px) {
+  @media (max-width: 1199.98px) {
      .u-section-2 {
       min-height: 1595px;
     }
@@ -550,7 +550,7 @@
     }
   }
   
-  @media (max-width: 991px) {
+  @media (max-width: 991.98px) {
      .u-section-2 {
       min-height: 2412px;
     }
@@ -615,7 +615,7 @@
     }
   }
   
-  @media (max-width: 767px) {
+  @media (max-width: 767.98px) {
      .u-section-2 {
       min-height: 5153px;
     }
@@ -680,7 +680,7 @@
     }
   }
   
-  @media (max-width: 575px) {
+  @media (max-width: 575.98px) {
      .u-section-2 {
       min-height: 3732px;
     }
@@ -839,7 +839,7 @@
     padding: 10px 47px;
   }
   
-  @media (max-width: 1199px) {
+  @media (max-width: 1199.98px) {
      .u-section-3 {
       min-height: 1140px;
     }
@@ -873,7 +873,7 @@
     }
   }
   
-  @media (max-width: 991px) {
+  @media (max-width: 991.98px) {
     .u-section-3 .u-image-1 {
       width: 689px;
       min-height: 515px;
@@ -899,7 +899,7 @@
     }
   }
   
-  @media (max-width: 767px) {
+  @media (max-width: 767.98px) {
      .u-section-3 {
       min-height: 1107px;
     }
@@ -937,7 +937,7 @@
     }
   }
   
-  @media (max-width: 575px) {
+  @media (max-width: 575.98px) {
      .u-section-3 {
       min-height: 984px;
     }
@@ -1086,7 +1086,7 @@
     padding: 30px;
   }
   
-  @media (max-width: 1199px) {
+  @media (max-width: 1199.98px) {
     .u-section-4 .u-layout-wrap-1 {
       margin-left: initial;
     }
@@ -1116,7 +1116,7 @@
     }
   }
   
-  @media (max-width: 991px) {
+  @media (max-width: 991.98px) {
     .u-section-4 .u-layout-cell-1 {
       min-height: 100px;
     }
@@ -1134,7 +1134,7 @@
     }
   }
   
-  @media (max-width: 767px) {
+  @media (max-width: 767.98px) {
     .u-section-4 .u-container-layout-2 {
       padding-left: 10px;
       padding-right: 10px;
@@ -1155,7 +1155,7 @@
     }
   }
   
-  @media (max-width: 575px) {
+  @media (max-width: 575.98px) {
     .u-section-4 .u-container-layout-1 {
       padding-left: 20px;
       padding-right: 20px;
