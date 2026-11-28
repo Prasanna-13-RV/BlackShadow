@@ -18,7 +18,7 @@ server with Ctrl+C.
 
 ## Deploy on Cloudflare Pages
 
-1. Commit and push the website files, including `images/blackshadow_logo.jpeg`.
+1. Commit and push the website files, including `images/blackshadow_logo.png`.
 2. In **Workers & Pages**, create a Pages project and connect the repository.
 3. Use your production branch, `exit 0` as the build command, and `.` as the
    build output directory. Deploy and check the resulting `pages.dev` site.
@@ -26,7 +26,7 @@ server with Ctrl+C.
 
 ## Deploy on Vercel
 
-1. Commit the website files, including `images/blackshadow_logo.jpeg`, and
+1. Commit the website files, including `images/blackshadow_logo.png`, and
    import the repository into Vercel.
 2. Select the **Other** framework preset. Leave the build command and output
    directory unset; the repository root contains the static site.
@@ -54,7 +54,7 @@ services must remain accessible.
 - `index.html`, `about.html`, `gallery.html`: site pages and page metadata.
 - `style/`: page layouts, navigation and animations.
 - `js/`: site scripts, including the responsive navigation.
-- `images/blackshadow_logo.jpeg`: header logo and favicon.
+- `images/blackshadow_logo.png`: header logo and favicon.
 
 The navigation is usable with a keyboard and remains available without
 JavaScript. Animations respect the visitor's reduced-motion preference.
