@@ -53,10 +53,14 @@
 }
 
 .site-hero-copy > p:not(.site-eyebrow) {
-  margin: 0 0 28px;
+  margin: 0 0 18px;
   color: #51484b;
   font-size: 1.05rem;
   line-height: 1.8;
+}
+
+.site-hero-copy > .site-action {
+  margin-top: 10px;
 }
 
 @media (max-width: 767.98px) {

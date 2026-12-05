@@ -34,6 +34,8 @@ body.u-body {
 .site-contact,
 .site-contact-inner,
 .about-intro,
+.site-stats,
+.site-founder,
 .u-section-2,
 .u-section-3,
 .u-section-4,
@@ -109,8 +111,37 @@ body.u-body {
 .site-contact h2,
 .site-contact h3,
 .about-intro h1,
-.site-hero-copy h1 {
+.site-hero-copy h1,
+.site-founder h2,
+.site-stats-inner strong {
 	color: #33352f;
+}
+
+.site-founder-role,
+.site-founder blockquote,
+.site-founder-tagline,
+.site-founder-highlight {
+	color: #6d7062;
+}
+
+.site-founder-body p,
+.site-founder blockquote p,
+.site-founder-signature,
+.site-stats-inner span {
+	color: #55584c;
+}
+
+.site-founder blockquote p {
+	color: #6d7062;
+}
+
+.site-stats-inner {
+	border-top: 1px solid #eae8e2;
+	border-bottom: 1px solid #eae8e2;
+}
+
+.site-founder-teaser {
+	background-color: #eae8e2;
 }
 
 .site-contact-copy > p:not(.site-eyebrow),
